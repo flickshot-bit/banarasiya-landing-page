@@ -43,17 +43,9 @@ banarasiya-cafe-landing-page
 └── assets
     ├── images
     └── icons
-🚀 How to Run the Project
 
-Clone the repository
 
-git clone https://github.com/yourusername/banarasiya-cafe-landing-page.git
 
-Navigate to the project folder
-
-cd banarasiya-cafe-landing-page
-
-Open index.html in your browser.
 
 🎯 Purpose of the Project
 
